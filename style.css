@@ -18,12 +18,12 @@ a:where(:not(.ps-linkedin)) { color: var(--ink); font-size: 14px; text-underline
     --ps-orange-soft: #ffb35c;
 }
 
-/* Hero: the LinkedIn banner, full width, never stretched */
-.ps-hero { margin: -24px -24px 32px; }
+/* Header: the LinkedIn banner at header size, left aligned, never stretched */
+.ps-hero { margin: 0 0 32px; }
 .ps-hero picture { display: block; }
-.ps-hero-banner { display: block; width: 100%; height: auto; }
+.ps-hero-banner { display: block; width: 100%; max-width: 270px; height: auto; border-radius: 8px; }
 .ps-hero-inner {
-    padding: 24px 24px 0;
+    padding: 20px 0 0;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -204,8 +204,9 @@ a:where(:not(.ps-linkedin)) { color: var(--ink); font-size: 14px; text-underline
 .ps-footer-line { color: rgba(255, 255, 255, 0.65); font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; }
 
 @media (min-width: 768px) {
-    .ps-hero { margin: -36px -36px 40px; }
-    .ps-hero-inner { padding: 32px 36px 0; gap: 16px; }
+    .ps-hero { margin: 0 0 40px; }
+    .ps-hero-banner { max-width: 600px; }
+    .ps-hero-inner { padding: 28px 0 0; gap: 16px; }
     .ps-hero-sub { font-size: 16px; line-height: 24px; max-width: 540px; }
     .ps-vision { padding-bottom: 44px; }
     .ps-vision-text { font-size: 26px; line-height: 36px; }
