@@ -226,3 +226,119 @@ a:where(:not(.ps-linkedin)) { color: var(--ink); font-size: 14px; text-underline
 
 /* Section labels: bold, in the blue of the Pave Street wordmark */
 p.group-label, p.file-group-label { color: #0a8cf5; font-size: 15px; font-weight: 800; text-align: left; }
+
+/* Overhaul */
+.ps-nav { display: flex; flex-wrap: wrap; column-gap: 18px; margin: -12px 0 10px; border-bottom: 1px solid var(--hairline); padding-bottom: 4px; }
+.ps-nav a { display: inline-flex; align-items: center; min-height: 40px; font-size: 14px; font-weight: 600; color: #21303c; text-decoration: none; }
+.ps-nav a:hover { color: #0a66c2; }
+.ps-headline { margin: 0; font-size: 26px; line-height: 32px; font-weight: 800; color: #0d0f12; }
+.ps-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.ps-actions a.ps-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1px solid #21303c; border-radius: 8px; font-size: 14px; font-weight: 600; color: #21303c; text-decoration: none; }
+.ps-actions a.ps-btn-main { background: #0a66c2; border-color: #0a66c2; color: #fff; }
+.ps-actions-team { margin-top: 12px; }
+.ps-proof { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; width: 100%; margin: 6px 0; }
+.ps-proof .ps-cred { background: #0d0f12; border: 0; border-radius: 8px; padding: 12px; }
+.ps-co { margin: 0 0 40px; background: #0d0f12; color: #fff; border-radius: 12px; padding: 20px; max-width: 600px; }
+.ps-co-wordmark { display: block; width: 150px; height: auto; border-radius: 4px; }
+.ps-co-title { margin: 14px 0 10px; font-size: 16px; line-height: 22px; }
+.ps-co-list { display: flex; flex-wrap: wrap; gap: 10px 32px; margin: 0; }
+.ps-co-list dt { color: var(--ps-blue); font-size: 12px; font-weight: 600; }
+.ps-co-list dd { margin: 2px 0 0; font-size: 15px; font-weight: 600; }
+.ps-co-license { margin: 14px 0 0; font-size: 13px; line-height: 20px; color: rgba(255,255,255,0.75); }
+.ps-co-license span { white-space: nowrap; }
+.group, .ps-proof, .ps-contact { scroll-margin-top: 12px; }
+@media (min-width: 768px) {
+    .ps-nav { margin: -16px 0 18px; column-gap: 28px; }
+    .ps-headline { font-size: 34px; line-height: 40px; }
+    .ps-proof { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    .ps-co { padding: 28px; }
+}
+.ps-about { align-items: flex-start; }
+.ps-sba-links a { text-decoration: underline; }
+
+/* Banner: edge to edge, fixed modest height, art cropped at the sides only, never stretched */
+html, body { overflow-x: clip; }
+.page { overflow: visible; }
+.ps-hero img.ps-hero-banner { display: block; width: 100vw; max-width: none; margin-left: calc(50% - 50vw); height: 120px; object-fit: cover; object-position: center; border-radius: 0; }
+@media (min-width: 768px) { .ps-hero img.ps-hero-banner { height: 150px; } }
+
+/* Headline: centered, banner tagline colors */
+.ps-hero .ps-headline { align-self: stretch; text-align: center; color: #2ca6ff; }
+.ps-hero .ps-headline span { color: #f69e0a; }
+
+/* Clickable credential cards, orange contact button, centered shield */
+.ps-proof a.ps-cred { display: block; text-decoration: none; }
+.ps-proof a.ps-cred:hover, .ps-proof a.ps-cred:focus-visible { outline: 2px solid #2ca6ff; }
+.ps-actions a.ps-btn.ps-btn-orange { background: #f69e0a; border-color: #f69e0a; color: #0d0f12; }
+.ps-about { flex-direction: column; align-items: stretch; }
+.ps-about .ps-about-badge { align-self: center; }
+.ps-co .ps-co-wordmark { margin-left: auto; margin-right: auto; }
+
+/* Uniformity: one column so every block shares the same left and right edges */
+.page { max-width: 880px; }
+.para, .ps-hero-sub, .ps-vision-text { max-width: none; }
+.para, .ps-hero-sub { font-size: 15px; line-height: 24px; color: #21303c; }
+.ps-hero-sub { align-self: stretch; }
+.ps-vision { padding: 0 0 40px; }
+.group, .ps-co, .ps-vision { margin-bottom: 40px; }
+.ps-vision { margin-bottom: 0; }
+.ps-co { max-width: none; }
+.ps-co-list { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 10px 16px; }
+.ps-proof, .ps-cap-grid { grid-auto-rows: 1fr; }
+.ps-actions { display: grid; grid-template-columns: 1fr; gap: 10px; width: 100%; }
+.ps-actions a.ps-btn { justify-content: center; gap: 8px; min-height: 48px; }
+.ps-actions-team { grid-template-columns: 1fr 1fr; margin-top: 12px; }
+.ps-actions a.ps-btn.ps-btn-youtube { background: #e60000; border-color: #e60000; color: #fff; }
+.ps-play { display: inline-flex; flex: none; align-items: center; justify-content: center; width: 24px; height: 17px; border-radius: 4px; background: #fff; }
+.ps-play::after { content: ""; margin-left: 2px; border-left: 8px solid #e60000; border-top: 5px solid transparent; border-bottom: 5px solid transparent; }
+.ps-linkedin { display: flex; justify-content: center; width: 100%; min-height: 48px; margin-top: 10px; border-radius: 8px; box-shadow: none; }
+.ps-footer { width: 100vw; margin-left: calc(50% - 50vw); margin-right: 0; }
+.ps-footer-row { gap: 20px; }
+.ps-footer .ps-footer-badge, .ps-footer .ps-footer-cert, .ps-footer .ps-footer-cert-circle { width: auto; height: 76px; }
+@media (min-width: 768px) {
+    .ps-actions, .ps-actions-team { grid-template-columns: repeat(2, 260px); width: auto; }
+    .ps-linkedin { width: 530px; }
+    .ps-footer .ps-footer-badge, .ps-footer .ps-footer-cert, .ps-footer .ps-footer-cert-circle { height: 96px; }
+}
+
+/* Instagram beside YouTube: three equal buttons */
+.ps-actions.ps-actions-team { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.ps-actions-team a.ps-btn { padding: 0 4px; gap: 6px; white-space: nowrap; }
+.ps-actions a.ps-btn.ps-btn-instagram { background: linear-gradient(45deg, #e8701f 0%, #dc2743 35%, #c42072 65%, #7a2fb8 100%); border: 0; color: #fff; }
+.ps-cam { position: relative; flex: none; width: 17px; height: 17px; border: 2px solid #fff; border-radius: 5px; }
+.ps-cam::before { content: ""; position: absolute; left: 3px; top: 3px; width: 7px; height: 7px; border: 2px solid #fff; border-radius: 50%; box-sizing: border-box; }
+.ps-cam::after { content: ""; position: absolute; right: 1px; top: 1px; width: 2px; height: 2px; border-radius: 50%; background: #fff; }
+@media (max-width: 359px) { .ps-actions-team a.ps-btn { font-size: 12px; gap: 4px; } .ps-actions-team .ps-play, .ps-actions-team .ps-cam { transform: scale(0.85); } }
+@media (min-width: 768px) { .ps-actions.ps-actions-team { width: 530px; gap: 10px; } }
+
+/* Headline always on one line */
+.ps-hero .ps-headline { white-space: nowrap; font-size: min(34px, calc((100vw - 48px) / 17.5)); line-height: 1.25; }
+
+/* Header built from the sharp wordmark, live text and drawn road, so it never blurs */
+.ps-mast { --h: 120px; width: 100vw; margin-left: calc(50% - 50vw); height: var(--h); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 7px; padding-bottom: calc(var(--h) * 0.24); overflow: hidden;
+  background:
+    linear-gradient(#fff, #fff) left calc(var(--h) * 0.758) / 100% 2px no-repeat,
+    repeating-linear-gradient(90deg, #ffc20e 0 20px, transparent 20px 35px) center calc(var(--h) * 0.87 + 1px) / 100% 3px no-repeat,
+    linear-gradient(#35383e calc(var(--h) * 0.758), #22262b calc(var(--h) * 0.758)); }
+.ps-mast-mark { display: block; width: 290px; max-width: 86vw; height: auto; }
+.ps-mast-tag { font-size: 11px; line-height: 14px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: #38b0ff; white-space: nowrap; }
+.ps-mast-tag span { color: #ffb30f; }
+@media (min-width: 768px) { .ps-mast { --h: 150px; gap: 7px; } .ps-mast-mark { width: 366px; } .ps-mast-tag { font-size: 14px; line-height: 18px; letter-spacing: 0.16em; } }
+
+/* Menu: centered, four across with Contact centered below on phones, one row on wide screens */
+.ps-nav { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; column-gap: 8px; margin: -12px 0 10px; }
+.ps-nav a { justify-content: center; font-size: min(13px, 3.3vw); white-space: nowrap; }
+.ps-nav a:last-child { grid-column: 1 / -1; justify-self: center; padding: 0 16px; }
+@media (min-width: 768px) { .ps-nav { display: flex; justify-content: center; column-gap: 40px; margin: -16px 0 18px; } .ps-nav a { font-size: 14px; } .ps-nav a:last-child { padding: 0; } }
+
+/* Company LinkedIn button, matching YouTube and Instagram */
+.ps-actions a.ps-btn.ps-btn-li { background: #0a66c2; border-color: #0a66c2; color: #fff; }
+.ps-li { display: inline-flex; flex: none; align-items: center; justify-content: center; width: 18px; height: 18px; border-radius: 4px; background: #fff; color: #0a66c2; font: 800 13px/1 Arial, sans-serif; }
+
+/* Logo story under the shield, closing line in the colors of Gary's screenshot */
+.ps-story { text-align: left; }
+.ps-story-title { margin: 0 0 8px; font-size: 15px; font-weight: 600; color: var(--ink); }
+.ps-story-line { margin: 12px 0 0; padding: 18px 16px; border-radius: 8px; background: #343439; color: #38a5f5; font-family: "Helvetica Neue", "Arial Narrow", "Roboto Condensed", Helvetica, Arial, sans-serif; font-stretch: condensed; font-weight: 700; font-size: min(28px, calc((100vw - 80px) / 17.5)); line-height: 1.3; white-space: nowrap; text-align: left; }
+.ps-story-line span { color: #f2991f; }
+
+.ps-story .ps-story-title { text-align: center; }
