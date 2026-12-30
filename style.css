@@ -18,7 +18,7 @@ a:where(:not(.ps-linkedin)) { color: var(--ink); font-size: 14px; text-underline
     --ps-orange-soft: #ffb35c;
 }
 
-/* Hero: the channel banner, full width, never stretched */
+/* Hero: the LinkedIn banner, full width, never stretched */
 .ps-hero { margin: -24px -24px 32px; }
 .ps-hero picture { display: block; }
 .ps-hero-banner { display: block; width: 100%; height: auto; }
