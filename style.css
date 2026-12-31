@@ -346,3 +346,8 @@ html, body { overflow-x: clip; }
 /* Headline moved under the contact line */
 .ps-headline.ps-headline-bottom { margin: 28px 0 0; text-align: center; color: #2ca6ff; white-space: nowrap; font-size: min(34px, calc((100vw - 48px) / 17.5)); line-height: 1.25; }
 .ps-headline-bottom span { color: #f69e0a; }
+
+/* Logo story as four lines */
+.ps-story-lines { text-align: left; }
+.ps-story-lines span { display: block; }
+.ps-story-lines span + span { margin-top: 10px; }
