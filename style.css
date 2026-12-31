@@ -364,4 +364,6 @@ html, body { overflow-x: clip; }
 }
 /* Logo story block centered under the logo (Gary's exception to left alignment) */
 .ps-about .ps-story, .ps-about .ps-story p, .ps-about .ps-story .ps-story-lines { text-align: center; }
-.ps-about .ps-story + div .para { text-align: center; }
+.ps-about .ps-story + div .para { text-align: left; }
+#teaming .para { font-size: 21px; line-height: 30px; }
+@media (min-width: 768px) { #teaming .para { font-size: 26px; line-height: 36px; } }
