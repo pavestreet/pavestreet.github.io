@@ -351,3 +351,17 @@ html, body { overflow-x: clip; }
 .ps-story-lines { text-align: left; }
 .ps-story-lines span { display: block; }
 .ps-story-lines span + span { margin-top: 10px; }
+
+/* One reading size (the vision statement) and section headers one step above it */
+.ps-hero .ps-hero-sub, .ps-about .para, .ps-vision .ps-vision-text { font-size: 21px; line-height: 30px; }
+.group .group-heading { font-size: 21px; line-height: 28px; }
+.group p.group-label, .ps-vision .ps-vision-label, .ps-story .ps-story-title { font-size: 24px; line-height: 30px; }
+.ps-vision .ps-vision-label { letter-spacing: 0.1em; margin-bottom: 4px; }
+@media (min-width: 768px) {
+    .ps-hero .ps-hero-sub, .ps-about .para, .ps-vision .ps-vision-text { font-size: 26px; line-height: 36px; }
+    .group .group-heading { font-size: 26px; line-height: 34px; }
+    .group p.group-label, .ps-vision .ps-vision-label, .ps-story .ps-story-title { font-size: 29px; line-height: 36px; }
+}
+/* Logo story block centered under the logo (Gary's exception to left alignment) */
+.ps-about .ps-story, .ps-about .ps-story p, .ps-about .ps-story .ps-story-lines { text-align: center; }
+.ps-about .ps-story + div .para { text-align: center; }
